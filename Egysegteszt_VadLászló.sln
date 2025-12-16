@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.1.32421.90
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Egysegteszt_VadLászló", "Egysegteszt_VadLászló\Egysegteszt_VadLászló.csproj", "{819A2CEC-8D4F-4D04-AB63-A658A89DBE6D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Rectangle_Test", "Rectangle_Test\Rectangle_Test.csproj", "{E06C11AB-0DF5-4080-901E-442F94F53DD3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{819A2CEC-8D4F-4D04-AB63-A658A89DBE6D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{819A2CEC-8D4F-4D04-AB63-A658A89DBE6D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{819A2CEC-8D4F-4D04-AB63-A658A89DBE6D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{819A2CEC-8D4F-4D04-AB63-A658A89DBE6D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E06C11AB-0DF5-4080-901E-442F94F53DD3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E06C11AB-0DF5-4080-901E-442F94F53DD3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E06C11AB-0DF5-4080-901E-442F94F53DD3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E06C11AB-0DF5-4080-901E-442F94F53DD3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2836A5FF-A11D-4A6C-89AA-E906FAAF0848}
+	EndGlobalSection
+EndGlobal
